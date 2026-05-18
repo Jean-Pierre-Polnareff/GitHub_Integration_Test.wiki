@@ -10,15 +10,12 @@ _Add report description here._
 
 ## Pages
 
-### Active Account Phone Inventory
-### Intensity, RPCs and WPCs
-### Page 2
-### Definitions
-### Summary
-### Scored Phones and Call Attempts
-### Page 1
-### Duplicate of Intensity, RPCs and WPCs
-### Detail - Amex Portfolios
+- Summary
+- Intensity, RPCs and WPCs
+- Scored Phones and Call Attempts
+- Detail - Amex Portfolios
+- Active Account Phone Inventory
+- Definitions
 
 ---
 
@@ -125,10 +122,10 @@ _Add report description here._
 
 ## Users
 
-_Add users here._
+
 
 ---
 
 ## Point of Contact
 
-_Add point of contact here._
+
