@@ -11,32 +11,32 @@ _Add report description here._
 ## Pages
 
 ### Summary
-![Summary](Git%20Integration%20Test_Amex%20Neustar_page1.png)
+![Summary]()
 
 _Add page description here._
 
 ### Intensity, RPCs and WPCs
-![Intensity, RPCs and WPCs](Git%20Integration%20Test_Amex%20Neustar_page2.png)
+![Intensity, RPCs and WPCs]()
 
 _Add page description here._
 
 ### Scored Phones and Call Attempts
-![Scored Phones and Call Attempts](Git%20Integration%20Test_Amex%20Neustar_page3.png)
+![Scored Phones and Call Attempts]()
 
 _Add page description here._
 
 ### Detail - Amex Portfolios
-![Detail - Amex Portfolios](Git%20Integration%20Test_Amex%20Neustar_page4.png)
+![Detail - Amex Portfolios]()
 
 _Add page description here._
 
 ### Active Account Phone Inventory
-![Active Account Phone Inventory](Git%20Integration%20Test_Amex%20Neustar_page5.png)
+![Active Account Phone Inventory]()
 
 _Add page description here._
 
 ### Definitions
-![Definitions](Git%20Integration%20Test_Amex%20Neustar_page6.png)
+![Definitions]()
 
 _Add page description here._
 
