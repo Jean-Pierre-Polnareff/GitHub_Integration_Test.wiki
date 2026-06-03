@@ -41,9 +41,7 @@
 
 ## SSIS Packages
 
-### CallMiner
-
-- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
+_No SSIS packages documented yet._
 
 
 ---
