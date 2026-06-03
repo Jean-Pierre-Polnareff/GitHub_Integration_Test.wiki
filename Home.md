@@ -8,6 +8,16 @@
 - [Amex Neustar](Amex%20Neustar)
 - [Email](Email)
 
+
+---
+
+## Power BI Reports
+
+_No reports documented yet._
+
+
+---
+
 ## SQL Stored Procedures
 
 ### BISQL
@@ -23,11 +33,6 @@
 - [pInitWorkflow](SP_pInitWorkflow)
 - [pUpdateConnParameter](SP_pUpdateConnParameter)
 - [pUpdateWFActivity](SP_pUpdateWFActivity)
-- [usp_02_SQL_Compliance_Sampling](SP_usp_02_SQL_Compliance_Sampling)
-- [usp_02_SQL_Compliance_Sampling_2](SP_usp_02_SQL_Compliance_Sampling_2)
-- [usp_03_SQL_Events_Unique_Compliance_ID_2](SP_usp_03_SQL_Events_Unique_Compliance_ID_2)
-- [usp_04_SQL_Events_Unique_ID_2](SP_usp_04_SQL_Events_Unique_ID_2)
-- [usp_07_SQL_Transcripts_Unique_ID_2](SP_usp_07_SQL_Transcripts_Unique_ID_2)
 - [usp_63_Rpt_SMS_IDL_Click_2](SP_usp_63_Rpt_SMS_IDL_Click_2)
 - [usp_67_SQL_ATT_SCVoice_Rep](SP_usp_67_SQL_ATT_SCVoice_Rep)
 - [usp_67_SQL_ATT_SCVoice_Rep_1](SP_usp_67_SQL_ATT_SCVoice_Rep_1)
@@ -35,12 +40,6 @@
 - [usp_78_SQL_USAALVSA_RAW](SP_usp_78_SQL_USAALVSA_RAW)
 - [usp_79_SQL_PAYINFO_RAW_AXP](SP_usp_79_SQL_PAYINFO_RAW_AXP)
 - [usp_81_SQL_RPT_AXPLEGAL_WLP](SP_usp_81_SQL_RPT_AXPLEGAL_WLP)
-
----
-
-## Power BI Reports
-
-_No reports documented yet._
 
 
 ---
