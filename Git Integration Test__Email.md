@@ -11,74 +11,76 @@ _Add report description here._
 ## Pages
 
 ### Dashboard
-![Dashboard](Git%20Integration%20Test_Email_page1.png)
+![Dashboard]()
 
 _Add page description here._
 
 ### Month-Letter
-![Month-Letter](Git%20Integration%20Test_Email_page2.png)
+![Month-Letter]()
 
 _Add page description here._
 
 ### Month-Domain
-![Month-Domain](Git%20Integration%20Test_Email_page3.png)
+![Month-Domain]()
 
 _Add page description here._
 
 ### Month-Send Domain
-![Month-Send Domain](Git%20Integration%20Test_Email_page4.png)
+![Month-Send Domain]()
 
 _Add page description here._
 
 ### Client-Letter
-![Client-Letter](Git%20Integration%20Test_Email_page5.png)
+![Client-Letter]()
 
 _Add page description here._
 
 ### Month
-![Month](Git%20Integration%20Test_Email_page6.png)
+![Month]()
 
 _Add page description here._
 
 ### Click Detail
-![Click Detail](Git%20Integration%20Test_Email_page7.png)
+![Click Detail]()
 
 _Add page description here._
 
 ### Lifetime Email
-![Lifetime Email](Git%20Integration%20Test_Email_page8.png)
+![Lifetime Email]()
 
 _Add page description here._
 
 ### Tail Report
-![Tail Report](Git%20Integration%20Test_Email_page9.png)
+![Tail Report]()
 
 _Add page description here._
 
 ### Daily Detail
-![Daily Detail](Git%20Integration%20Test_Email_page10.png)
+![Daily Detail]()
 
 _Add page description here._
 
 ### Hourly Detail
-![Hourly Detail](Git%20Integration%20Test_Email_page11.png)
+![Hourly Detail]()
 
 _Add page description here._
 
 ### Spam Report
-![Spam Report](Git%20Integration%20Test_Email_page12.png)
+![Spam Report]()
 
 _Add page description here._
 
 ### Sandbox
-![Sandbox](Git%20Integration%20Test_Email_page13.png)
+![Sandbox]()
 
 _Add page description here._
 
 ### Definitions
-![Definitions](Git%20Integration%20Test_Email_page14.png)
+![Definitions]()
 
 _Add page description here._
+
+---
 
 ---
 
