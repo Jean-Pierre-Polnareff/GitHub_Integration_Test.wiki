@@ -41,7 +41,9 @@
 
 ## SSIS Packages
 
-_No SSIS packages documented yet._
+### DWDailyUpdate
+
+- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
 
 
 ---
