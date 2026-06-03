@@ -15,7 +15,7 @@
 
 ### CallMiner
 
-- [CallMiner_InsertToProduction](SSIS_CallMiner_InsertToProduction)
+- [CallMiner_ImportJSONFileToSQL](SSIS_CallMiner_ImportJSONFileToSQL)
 
 
 ---
