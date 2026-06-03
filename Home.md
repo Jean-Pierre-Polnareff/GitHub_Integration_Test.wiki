@@ -45,5 +45,9 @@
 
 - [CallMiner_ImportJSONFromNewAPI](SSIS_CallMiner_ImportJSONFromNewAPI)
 
+### DWDailyUpdate
+
+- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
+
 
 ---
