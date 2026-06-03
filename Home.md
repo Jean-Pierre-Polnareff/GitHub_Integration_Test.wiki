@@ -11,17 +11,6 @@
 
 ---
 
-## SSIS Packages
-
-### CallMiner
-
-- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
-- [DW_Daily_Load_Dim_Fact](SSIS_DW_Daily_Load_Dim_Fact)
-- [DW_Daily_Load_Pymt_Facts](SSIS_DW_Daily_Load_Pymt_Facts)
-
-
----
-
 ## SQL Stored Procedures
 
 ### BISQL
@@ -46,6 +35,15 @@
 - [usp_78_SQL_USAALVSA_RAW](SP_usp_78_SQL_USAALVSA_RAW)
 - [usp_79_SQL_PAYINFO_RAW_AXP](SP_usp_79_SQL_PAYINFO_RAW_AXP)
 - [usp_81_SQL_RPT_AXPLEGAL_WLP](SP_usp_81_SQL_RPT_AXPLEGAL_WLP)
+
+
+---
+
+## SSIS Packages
+
+### CallMiner
+
+- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
 
 
 ---
