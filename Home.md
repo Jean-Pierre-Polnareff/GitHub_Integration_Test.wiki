@@ -41,9 +41,9 @@
 
 ## SSIS Packages
 
-### DWDailyUpdate
+### CallMiner
 
-- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
+- [CallMiner_ImportJSONFromNewAPI](SSIS_CallMiner_ImportJSONFromNewAPI)
 
 
 ---
