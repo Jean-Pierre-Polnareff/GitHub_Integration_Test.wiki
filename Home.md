@@ -15,7 +15,7 @@
 
 ### CallMiner
 
-- [CallMiner_ImportJSONFileToSQL](SSIS_CallMiner_ImportJSONFileToSQL)
+- [CallMiner_ImportJSONFromNewAPI](SSIS_CallMiner_ImportJSONFromNewAPI)
 
 
 ---
