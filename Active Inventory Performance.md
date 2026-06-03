@@ -11,44 +11,46 @@ _Add report description here._
 ## Pages
 
 ### Dashboard
-![Dashboard]()
+![Dashboard](Git%20Integration%20Test_Active%20Inventory%20Performance_page1.png)
 
 _Add page description here._
 
 ### Monthly Trend
-![Monthly Trend]()
+![Monthly Trend](Git%20Integration%20Test_Active%20Inventory%20Performance_page2.png)
 
 _Add page description here._
 
 ### CRM
-![CRM]()
+![CRM](Git%20Integration%20Test_Active%20Inventory%20Performance_page3.png)
 
 _Add page description here._
 
 ### Client
-![Client]()
+![Client](Git%20Integration%20Test_Active%20Inventory%20Performance_page4.png)
 
 _Add page description here._
 
 ### List Age
-![List Age]()
+![List Age](Git%20Integration%20Test_Active%20Inventory%20Performance_page5.png)
 
 _Add page description here._
 
 ### Customer State
-![Customer State]()
+![Customer State](Git%20Integration%20Test_Active%20Inventory%20Performance_page6.png)
 
 _Add page description here._
 
 ### Sandbox
-![Sandbox]()
+![Sandbox](Git%20Integration%20Test_Active%20Inventory%20Performance_page7.png)
 
 _Add page description here._
 
 ### Definitions
-![Definitions]()
+![Definitions](Git%20Integration%20Test_Active%20Inventory%20Performance_page8.png)
 
 _Add page description here._
+
+---
 
 ---
 
@@ -126,33 +128,33 @@ _Add page description here._
 
 ## Measures
 
-| TableName                  | Measure                            | Expression                                                                                                                                                                                                                                                                                                 |
-| -------------------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| RPT_Active_Inv_Performance | Avg Balance                        | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[balances]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                     |
-| RPT_Active_Inv_Performance | Call Penetration                   | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                        |
-| RPT_Active_Inv_Performance | Unq Call Penetration               | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                    |
-| RPT_Active_Inv_Performance | RPC Call Penetration               | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[rpc_calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                    |
-| RPT_Active_Inv_Performance | Unq RPC Call Penetration           | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_rpc_calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                |
-| RPT_Active_Inv_Performance | Letter Penetration                 | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[letters]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                      |
-| RPT_Active_Inv_Performance | Unq Letter Penetration             | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_letters]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                  |
-| RPT_Active_Inv_Performance | Account Conversion                 | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_payers]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                   |
-| RPT_Active_Inv_Performance | Payments per Call                  | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[payments]),SUM(RPT_Active_Inv_Performance[calls])))                                                                                                                                                                                                        |
-| RPT_Active_Inv_Performance | Liquidation                        | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[payments]),SUM(RPT_Active_Inv_Performance[balances])))                                                                                                                                                                                                     |
-| RPT_Active_Inv_Performance | Gross Unit Yield                   | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[payments]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                     |
-| RPT_Active_Inv_Performance | DateRange                          | ```<br><br>VAR RangeStart = Min(RPT_Active_Inv_Performance[rpt_month])<br>VAR RangeEnd = Max(RPT_Active_Inv_Performance[rpt_month])<br>Return<br>CONCATENATE(CONCATENATE(RangeStart," - "),RangeEnd)<br>```                                                                                                |
-| RPT_Active_Inv_Performance | SelectedValue                      | SELECTEDVALUE(RPT_Active_Inv_Performance[Month-Year])                                                                                                                                                                                                                                                      |
-| RPT_Active_Inv_Performance | Top 10 Clients                     | VAR ClientsbyPayments = RANKX(ALL(RPT_Active_Inv_Performance[clientparent_new]),calculate(SUM(RPT_Active_Inv_Performance[payments])),,DESC,Dense)<br>RETURN<br>IF(ClientsbyPayments <= 'Select Top N Clients'[Select Top N Clients Value] , calculate(SUM(RPT_Active_Inv_Performance[payments])), BLANK()) |
-| RPT_Active_Inv_Performance | List DateRange                     | ```<br><br>VAR RangeStart = Min(RPT_Active_Inv_Performance[rpt_month])<br>VAR RangeEnd = Max(RPT_Active_Inv_Performance[rpt_month])<br>Return<br>CONCATENATE(CONCATENATE(format(RangeStart,"MMM-YY")," - "),format(RangeEnd,"MMM-YY"))<br>```                                                              |
-| RPT_Active_Inv_Performance | Call Penetration (OB)              | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[calls_ob]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                     |
-| RPT_Active_Inv_Performance | Call Penetration (IB)              | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[calls_ib]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                     |
-| RPT_Active_Inv_Performance | Unq RPC Call Penetration (IB)      | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_rpc_calls_ib]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                             |
-| RPT_Active_Inv_Performance | Unq RPC Call Penetration (OB)      | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_rpc_calls_ob]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                             |
-| RPT_Active_Inv_Performance | SMS Penetration                    | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[sms_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                     |
-| RPT_Active_Inv_Performance | Unq SMS Penetration                | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_sms_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                 |
-| RPT_Active_Inv_Performance | Email Penetration                  | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[emails_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                  |
-| RPT_Active_Inv_Performance | Unq Email Penetration              | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_emails_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                              |
-| RPT_Active_Inv_Performance | Total Attempts Across all Channels | CALCULATE(SUM(RPT_Active_Inv_Performance[calls])+SUM(RPT_Active_Inv_Performance[sms_sent])+SUM(RPT_Active_Inv_Performance[letters])+SUM(RPT_Active_Inv_Performance[emails_sent]))                                                                                                                          |
-| RPT_Active_Inv_Performance | Penetration Across all Channels    | CALCULATE(DIVIDE([Total Attempts Across all Channels],SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                          |
+| TableName                  | Measure                            | Expression                                                                                                                                                                                                                                                                                           |
+| -------------------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| RPT_Active_Inv_Performance | Avg Balance                        | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[balances]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                               |
+| RPT_Active_Inv_Performance | Call Penetration                   | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                  |
+| RPT_Active_Inv_Performance | Unq Call Penetration               | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                              |
+| RPT_Active_Inv_Performance | RPC Call Penetration               | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[rpc_calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                              |
+| RPT_Active_Inv_Performance | Unq RPC Call Penetration           | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_rpc_calls]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                          |
+| RPT_Active_Inv_Performance | Letter Penetration                 | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[letters]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                |
+| RPT_Active_Inv_Performance | Unq Letter Penetration             | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_letters]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                            |
+| RPT_Active_Inv_Performance | Account Conversion                 | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_payers]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                             |
+| RPT_Active_Inv_Performance | Payments per Call                  | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[payments]),SUM(RPT_Active_Inv_Performance[calls])))                                                                                                                                                                                                  |
+| RPT_Active_Inv_Performance | Liquidation                        | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[payments]),SUM(RPT_Active_Inv_Performance[balances])))                                                                                                                                                                                               |
+| RPT_Active_Inv_Performance | Gross Unit Yield                   | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[payments]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                               |
+| RPT_Active_Inv_Performance | DateRange                          | ```  VAR RangeStart = Min(RPT_Active_Inv_Performance[rpt_month]) VAR RangeEnd = Max(RPT_Active_Inv_Performance[rpt_month]) Return CONCATENATE(CONCATENATE(RangeStart," - "),RangeEnd) ```                                                                                                            |
+| RPT_Active_Inv_Performance | SelectedValue                      | SELECTEDVALUE(RPT_Active_Inv_Performance[Month-Year])                                                                                                                                                                                                                                                |
+| RPT_Active_Inv_Performance | Top 10 Clients                     | VAR ClientsbyPayments = RANKX(ALL(RPT_Active_Inv_Performance[clientparent_new]),calculate(SUM(RPT_Active_Inv_Performance[payments])),,DESC,Dense) RETURN IF(ClientsbyPayments <= 'Select Top N Clients'[Select Top N Clients Value] , calculate(SUM(RPT_Active_Inv_Performance[payments])), BLANK()) |
+| RPT_Active_Inv_Performance | List DateRange                     | ```  VAR RangeStart = Min(RPT_Active_Inv_Performance[rpt_month]) VAR RangeEnd = Max(RPT_Active_Inv_Performance[rpt_month]) Return CONCATENATE(CONCATENATE(format(RangeStart,"MMM-YY")," - "),format(RangeEnd,"MMM-YY")) ```                                                                          |
+| RPT_Active_Inv_Performance | Call Penetration (OB)              | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[calls_ob]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                               |
+| RPT_Active_Inv_Performance | Call Penetration (IB)              | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[calls_ib]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                               |
+| RPT_Active_Inv_Performance | Unq RPC Call Penetration (IB)      | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_rpc_calls_ib]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                       |
+| RPT_Active_Inv_Performance | Unq RPC Call Penetration (OB)      | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_rpc_calls_ob]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                       |
+| RPT_Active_Inv_Performance | SMS Penetration                    | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[sms_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                               |
+| RPT_Active_Inv_Performance | Unq SMS Penetration                | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_sms_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                           |
+| RPT_Active_Inv_Performance | Email Penetration                  | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[emails_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                            |
+| RPT_Active_Inv_Performance | Unq Email Penetration              | CALCULATE(DIVIDE(SUM(RPT_Active_Inv_Performance[unq_emails_sent]),SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                        |
+| RPT_Active_Inv_Performance | Total Attempts Across all Channels | CALCULATE(SUM(RPT_Active_Inv_Performance[calls])+SUM(RPT_Active_Inv_Performance[sms_sent])+SUM(RPT_Active_Inv_Performance[letters])+SUM(RPT_Active_Inv_Performance[emails_sent]))                                                                                                                    |
+| RPT_Active_Inv_Performance | Penetration Across all Channels    | CALCULATE(DIVIDE([Total Attempts Across all Channels],SUM(RPT_Active_Inv_Performance[accounts])))                                                                                                                                                                                                    |
 
 ---
 
