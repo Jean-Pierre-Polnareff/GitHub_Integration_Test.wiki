@@ -11,21 +11,6 @@
 
 ---
 
-## SQL Stored Procedures
-
-### BISQL
-
-#### Speech_Analytics
-
-##### dbo
-
-- [usp_17_SQL_Payment_Data_Veldos_2](SP_usp_17_SQL_Payment_Data_Veldos_2)
-- [usp_18_SQL_Collection_Effectiveness_Veldos_2](SP_usp_18_SQL_Collection_Effectiveness_Veldos_2)
-- [usp_21_SQL_AXPINCENTIVE_Update_2](SP_usp_21_SQL_AXPINCENTIVE_Update_2)
-
-
----
-
 ## SSIS Packages
 
 ### CallMiner
@@ -37,6 +22,23 @@
 - [Cache_Extractions](SSIS_Cache_Extractions)
 - [Cache_Staging_Customer](SSIS_Cache_Staging_Customer)
 - [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
+
+
+---
+
+## SQL Stored Procedures
+
+### BISQL
+
+#### Speech_Analytics
+
+##### dbo
+
+- [pTblClientStreams_NewClient_Email](SP_pTblClientStreams_NewClient_Email)
+- [usp_17_SQL_Payment_Data_Veldos_2](SP_usp_17_SQL_Payment_Data_Veldos_2)
+- [usp_18_SQL_Collection_Effectiveness_Veldos_2](SP_usp_18_SQL_Collection_Effectiveness_Veldos_2)
+- [usp_21_SQL_AXPINCENTIVE_Update_2](SP_usp_21_SQL_AXPINCENTIVE_Update_2)
+- [usp_67_SQL_ATT_SCVoice_Rep](SP_usp_67_SQL_ATT_SCVoice_Rep)
 
 
 ---
