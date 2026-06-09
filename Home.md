@@ -11,19 +11,6 @@
 
 ---
 
-## SSIS Packages
-
-### CallMiner
-
-- [CallMiner_ImportJSONFromNewAPI](SSIS_CallMiner_ImportJSONFromNewAPI)
-
-### DWDailyUpdate
-
-- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
-
-
----
-
 ## SQL Stored Procedures
 
 ### BISQL
@@ -35,6 +22,21 @@
 - [usp_17_SQL_Payment_Data_Veldos_2](SP_usp_17_SQL_Payment_Data_Veldos_2)
 - [usp_18_SQL_Collection_Effectiveness_Veldos_2](SP_usp_18_SQL_Collection_Effectiveness_Veldos_2)
 - [usp_21_SQL_AXPINCENTIVE_Update_2](SP_usp_21_SQL_AXPINCENTIVE_Update_2)
+
+
+---
+
+## SSIS Packages
+
+### CallMiner
+
+- [CallMiner_ImportJSONFromNewAPI](SSIS_CallMiner_ImportJSONFromNewAPI)
+
+### DWDailyUpdate
+
+- [Cache_Extractions](SSIS_Cache_Extractions)
+- [Cache_Staging_Customer](SSIS_Cache_Staging_Customer)
+- [DW_Daily_Extraction](SSIS_DW_Daily_Extraction)
 
 
 ---
