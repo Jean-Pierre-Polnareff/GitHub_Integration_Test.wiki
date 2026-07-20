@@ -14,6 +14,10 @@
 <li><strong>Last Modified:</strong> 2024-10-09 19:09:56.847</li>
 </ul>
 <h2>Description</h2>
+
+File containing the data regarding promises made by accounts as next payment are processed. 
+
+
 <h2>Schedule(s)</h2>
 
 Schedule Name | Enabled | Recurrence | Start Date | End Date
@@ -58,6 +62,9 @@ PostDates - Daily | Yes | Runs every 20 minutes, daily, between 07:40:00 and 10:
 <p><strong>Step 12 — usp_Insert_RPT_Postdate_25Mth_USBank</strong></p>
 <pre><code>exec usp_Insert_RPT_Postdate_25Mth_USBank;
 </code></pre>
-<h2>Related Reports</h2></body></html><!--EndFragment-->
+<h2>Related Reports</h2>
+
+[PostDates](https://app.powerbi.com/groups/22c66a94-0780-4c24-ab79-33fef94a9153/reports/31ae29e9-f077-49b3-bfcf-ce2128f551bc/ReportSection65923f0b0374a0504ebe?experience=power-bi)
+</body></html><!--EndFragment-->
 </body>
 </html>
