@@ -6,7 +6,7 @@
 <li><strong>Status:</strong> Enabled</li>
 <li><strong>Owner:</strong> sa</li>
 <li><strong>Category:</strong> [Uncategorized (Local)]</li>
-<li><strong>Databases Used:</strong> N/A (no SQL database steps)</li>
+<li><strong>Databases Used:</strong> N/A</li>
 <li><strong>Subsystem(s):</strong> SSIS</li>
 <li><strong>Step Count:</strong> 4</li>
 <li><strong>Email Notification:</strong> On Failure</li>
@@ -14,6 +14,10 @@
 <li><strong>Last Modified:</strong> 2022-10-28 13:23:52.940</li>
 </ul>
 <h2>Description</h2>
+
+Map drives, transfer and process the Complaint Import files from Northland to Corp domain, and process files.
+
+
 <h2>Schedule(s)</h2>
 
 Schedule Name | Enabled | Recurrence | Start Date | End Date
