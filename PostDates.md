@@ -15,7 +15,7 @@
 </ul>
 <h2>Description</h2>
 
-File containing the data regarding promises made by accounts as next payment are processed. It backfills missing client IDs and customer IDs, reconciles new postdate records against client/customer data, then rebuilds metrics covering upcoming postdated checks, per-account summaries, forward 
+File containing the data regarding promises made by accounts as next payment are processed. It backfills missing client IDs and customer IDs, reconciles new postdate records against client/customer data, then rebuilds metrics covering upcoming postdated checks, per-account summaries and future 12 months promises.
 
 
 <h2>Schedule(s)</h2>
