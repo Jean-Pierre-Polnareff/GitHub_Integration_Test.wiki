@@ -15,7 +15,7 @@
 </ul>
 <h2>Description</h2>
 
-Map drives, transfer and process the Complaint Import files from Northland to Corp domain, and process files.
+Map drives, transfer and process the Complaint Import files from Northland to Corp domain, and process files. Pulls complaint records from a vendor-provided flat file into the DW_STAGING complaints table. Each record captures consumer complaint details such as who was involved, when it was received and resolved, the nature and type of complaint, investigation outcome, and any corrective action taken.
 
 
 <h2>Schedule(s)</h2>
@@ -38,6 +38,8 @@ ComplaintImport | Yes | Runs once, weekly at 07:30:00 on Sun, Mon, Tue, Wed, Thu
 <p><strong>Step 4 — ComplaintImport</strong></p>
 <pre><code>/FILE "\"\\DFW2-BISQL-001\SSISPackagesProduction\ComplaintImport\ComplaintImport.dtsx\"" /CHECKPOINTING OFF /REPORTING E
 </code></pre>
-<h2>Related Reports</h2></body></html><!--EndFragment-->
+<h2>Related Reports</h2>
+[Complaint Reporting](https://app.powerbi.com/groups/c6f9b54a-275e-4c8c-851a-384d67df837c/reports/9afaf136-d639-4ff1-8ff9-95c474ed0c4a/ReportSectioncf07f4bfc23cd39d50d2?experience=power-bi)
+</body></html><!--EndFragment-->
 </body>
 </html>
