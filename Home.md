@@ -66,7 +66,6 @@
 - [usp_RPT_Client_KPI_ScoreCard_ins](SP_usp_RPT_Client_KPI_ScoreCard_ins)
 - [usp_RPT_Envision_Placement](SP_usp_RPT_Envision_Placement)
 - [usp_RPT_Envision_Placement_1](SP_usp_RPT_Envision_Placement_1)
-- [usp_RPT_Model_Performance_Sloping_RptMonth](SP_usp_RPT_Model_Performance_Sloping_RptMonth)
 - [usp_RPT_Model_Performance_Sloping_RptMonth_Auto](SP_usp_RPT_Model_Performance_Sloping_RptMonth_Auto)
 - [usp_RPT_SMS_Threshold_Excpt](SP_usp_RPT_SMS_Threshold_Excpt)
 - [usp_RPT_TCPA_30_Day_Excpt](SP_usp_RPT_TCPA_30_Day_Excpt)
@@ -108,6 +107,7 @@
 - [usp_18_SQL_Collection_Effectiveness_Veldos_2](SP_usp_18_SQL_Collection_Effectiveness_Veldos_2)
 - [usp_21_SQL_AXPINCENTIVE_Update_2](SP_usp_21_SQL_AXPINCENTIVE_Update_2)
 - [usp_67_SQL_ATT_SCVoice_Rep](SP_usp_67_SQL_ATT_SCVoice_Rep)
+- [usp_RPT_Model_Performance_Sloping_RptMonth](SP_usp_RPT_Model_Performance_Sloping_RptMonth)
 
 
 ---
