@@ -13,32 +13,20 @@ The report shows the performance of the active accounts of the specific month.
 ### Dashboard
 ![Dashboard](Git%20Integration%20Test_Active%20Inventory%20Performance_page1.png)
 
-_Add page description here._
-
 ### Monthly Trend
 ![Monthly Trend](Git%20Integration%20Test_Active%20Inventory%20Performance_page2.png)
-
-_Add page description here._
 
 ### CRM
 ![CRM](Git%20Integration%20Test_Active%20Inventory%20Performance_page3.png)
 
-_Add page description here._
-
 ### Client
 ![Client](Git%20Integration%20Test_Active%20Inventory%20Performance_page4.png)
-
-_Add page description here._
 
 ### List Age
 ![List Age](Git%20Integration%20Test_Active%20Inventory%20Performance_page5.png)
 
-_Add page description here._
-
 ### Customer State
 ![Customer State](Git%20Integration%20Test_Active%20Inventory%20Performance_page6.png)
-
-_Add page description here._
 
 ### Sandbox
 ![Sandbox](Git%20Integration%20Test_Active%20Inventory%20Performance_page7.png)
@@ -48,7 +36,6 @@ _Add page description here._
 ### Definitions
 ![Definitions](Git%20Integration%20Test_Active%20Inventory%20Performance_page8.png)
 
-_Add page description here._
 
 ---
 
