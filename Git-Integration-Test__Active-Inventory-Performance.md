@@ -4,7 +4,7 @@
 
 ## Description
 
-_Add report description here._
+The report shows the performance of the active accounts of the specific month.
 
 ---
 
