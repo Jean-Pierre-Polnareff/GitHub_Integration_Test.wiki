@@ -31,8 +31,6 @@ The report shows the performance of the active accounts of the specific month.
 ### Sandbox
 ![Sandbox](Git%20Integration%20Test_Active%20Inventory%20Performance_page7.png)
 
-_Add page description here._
-
 ### Definitions
 ![Definitions](Git%20Integration%20Test_Active%20Inventory%20Performance_page8.png)
 
