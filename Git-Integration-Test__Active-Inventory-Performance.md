@@ -4,7 +4,7 @@
 
 ## Description
 
-The report shows the performance of the active accounts of the specific month. It tracks account level engagements such as Right party contact, Penetration and Payments across all email, phone, letter and SMS contacts. The breakdowns are based on CRM, clients, age and customer state.
+The report shows the performance of the active accounts of the specific month. It tracks account level engagements such as Right party contact, Penetration and Payments across all email, phone, letter and SMS contacts. The breakdowns are based on CRM, clients, list age and customer state.
 
 ---
 
