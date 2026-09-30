@@ -11,78 +11,74 @@ _Add report description here._
 ## Pages
 
 ### Dashboard
-![Dashboard]()
+![Dashboard](Git%20Integration%20Test_Email_page1.png)
 
-_Add page description here._
+
 
 ### Month-Letter
-![Month-Letter]()
+![Month-Letter](Git%20Integration%20Test_Email_page2.png)
 
-_Add page description here._
+
 
 ### Month-Domain
-![Month-Domain]()
+![Month-Domain](Git%20Integration%20Test_Email_page3.png)
 
-_Add page description here._
+
 
 ### Month-Send Domain
-![Month-Send Domain]()
+![Month-Send Domain](Git%20Integration%20Test_Email_page4.png)
 
-_Add page description here._
+
 
 ### Client-Letter
-![Client-Letter]()
+![Client-Letter](Git%20Integration%20Test_Email_page5.png)
 
-_Add page description here._
+
 
 ### Month
-![Month]()
+![Month](Git%20Integration%20Test_Email_page6.png)
 
-_Add page description here._
+
 
 ### Click Detail
-![Click Detail]()
+![Click Detail](Git%20Integration%20Test_Email_page7.png)
 
-_Add page description here._
+
 
 ### Lifetime Email
-![Lifetime Email]()
+![Lifetime Email](Git%20Integration%20Test_Email_page8.png)
 
-_Add page description here._
+
 
 ### Tail Report
-![Tail Report]()
+![Tail Report](Git%20Integration%20Test_Email_page9.png)
 
-_Add page description here._
+
 
 ### Daily Detail
-![Daily Detail]()
+![Daily Detail](Git%20Integration%20Test_Email_page10.png)
 
-_Add page description here._
+
 
 ### Hourly Detail
-![Hourly Detail]()
+![Hourly Detail](Git%20Integration%20Test_Email_page11.png)
 
-_Add page description here._
+
 
 ### Spam Report
-![Spam Report]()
+![Spam Report](Git%20Integration%20Test_Email_page12.png)
 
-_Add page description here._
+
 
 ### Sandbox
-![Sandbox]()
+![Sandbox](Git%20Integration%20Test_Email_page13.png)
 
-_Add page description here._
+
 
 ### Definitions
-![Definitions]()
+![Definitions](Git%20Integration%20Test_Email_page14.png)
 
-_Add page description here._
 
----
-
----
 
 ---
 
@@ -114,6 +110,75 @@ _Add page description here._
 | LocalDateTable_da5de468-2f90-4351-a3c5-011d2903aebe    | Calendar(Date(Year(MIN('Rpt_Email_Spampage'[Delivered Date])), 1, 1), Date(Year(MAX('Rpt_Email_Spampage'[Delivered Date])), 12, 31))                                                                                                                                                                                                                                |
 | LocalDateTable_e256bf4b-0e55-45a0-9d58-06314758b4de    | Calendar(Date(Year(MIN('RPT_email_hourly'[event_date])), 1, 1), Date(Year(MAX('RPT_email_hourly'[event_date])), 12, 31))                                                                                                                                                                                                                                            |
 | Views                                                  | { ("Letter", NAMEOF('Rpt_Email_Spampage'[Letter]), 0), ("CRM", NAMEOF('Rpt_Email_Spampage'[CRM]), 1), ("Send Domain", NAMEOF('Rpt_Email_Spampage'[Send Domain]), 2), ("Client Stream", NAMEOF('Rpt_Email_Spampage'[ClientStream]), 3), ("Report Week", NAMEOF('Rpt_Email_Spampage'[Report Week]), 4), ("Spam Month", NAMEOF('Rpt_Email_Spampage'[Spam Month]), 5) } |
+
+---
+
+## Data Model
+
+```mermaid
+erDiagram
+    RPT_Email["RPT_Email"] {
+        string clientid FK
+    }
+    RPT_email_firstmo_unq["RPT_email_firstmo_unq"] {
+        string clientid FK
+    }
+    EmailRPT_Clicks["EmailRPT_Clicks"] {
+        string clientid FK
+    }
+    vw_Amex_ClientCodes_LookupTable["vw_Amex_ClientCodes_LookupTable"] {
+        string ClientCode PK
+    }
+    RPT_email_hourly["RPT_email_hourly"] {
+        string clientsclientid FK
+    }
+    RPT_email_response_curve["RPT_email_response_curve"] {
+        string clientid FK
+    }
+    Rpt_Email_Spampage["Rpt_Email_Spampage"] {
+        string ClientId FK
+    }
+    EmailRPT_Clicks }o--|| vw_Amex_ClientCodes_LookupTable : "clientid → ClientCode"
+    RPT_Email }o--|| vw_Amex_ClientCodes_LookupTable : "clientid → ClientCode"
+    RPT_email_firstmo_unq }o--|| vw_Amex_ClientCodes_LookupTable : "clientid → ClientCode"
+    RPT_email_hourly }o--|| vw_Amex_ClientCodes_LookupTable : "clientsclientid → ClientCode"
+    RPT_email_response_curve }o--|| vw_Amex_ClientCodes_LookupTable : "clientid → ClientCode"
+    Rpt_Email_Spampage }o--|| vw_Amex_ClientCodes_LookupTable : "ClientId → ClientCode"
+```
+
+_Solid line = active relationship, dashed = inactive. → single-direction filter, ⇄ bidirectional filter. Only key columns used in relationships are shown; see Schema for all columns._
+
+### Relationships
+
+| From Table               | From Column     | To Table                        | To Column  | Cardinality | Cross Filter | Active |
+| ------------------------ | --------------- | ------------------------------- | ---------- | ----------- | ------------ | ------ |
+| EmailRPT_Clicks          | clientid        | vw_Amex_ClientCodes_LookupTable | ClientCode | *:1         | Single       | Yes    |
+| RPT_Email                | clientid        | vw_Amex_ClientCodes_LookupTable | ClientCode | *:1         | Single       | Yes    |
+| RPT_email_firstmo_unq    | clientid        | vw_Amex_ClientCodes_LookupTable | ClientCode | *:1         | Single       | Yes    |
+| RPT_email_hourly         | clientsclientid | vw_Amex_ClientCodes_LookupTable | ClientCode | *:1         | Single       | Yes    |
+| RPT_email_response_curve | clientid        | vw_Amex_ClientCodes_LookupTable | ClientCode | *:1         | Single       | Yes    |
+| Rpt_Email_Spampage       | ClientId        | vw_Amex_ClientCodes_LookupTable | ClientCode | *:1         | Single       | Yes    |
+
+<details>
+<summary>Auto date/time relationships (13) — generated by Power BI's Auto date/time setting</summary>
+
+| Table                    | Date Column            |
+| ------------------------ | ---------------------- |
+| RPT_Email                | send_date              |
+| EmailRPT_Clicks          | send_date              |
+| RPT_email_firstmo_unq    | first_send_event_month |
+| RPT_Email                | Month Date             |
+| RPT_email_hourly         | event_date             |
+| RPT_email_hourly         | InsertDate             |
+| RPT_email_response_curve | send_date              |
+| RPT_email_response_curve | Month Date             |
+| EmailRPT_Clicks          | Month Date             |
+| Rpt_Email_Spampage       | Report Date            |
+| Rpt_Email_Spampage       | Spam Date              |
+| Rpt_Email_Spampage       | Delivered Date         |
+| vw_DimEmailCostSave      | CalendarDate           |
+
+</details>
 
 ---
 

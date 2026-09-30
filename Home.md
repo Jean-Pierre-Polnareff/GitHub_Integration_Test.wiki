@@ -1,13 +1,5 @@
 
 
-## Power BI Reports
-
-### Git Integration Test
-
-- [Active Inventory Performance](Git%20Integration%20Test__Active%20Inventory%20Performance)
-- [Amex Neustar](Git%20Integration%20Test__Amex%20Neustar)
-- [Email](Git%20Integration%20Test__Email)
-
 
 ---
 
@@ -207,6 +199,20 @@
 - [usp_21_SQL_AXPINCENTIVE_Update_2](SP_usp_21_SQL_AXPINCENTIVE_Update_2)
 - [usp_67_SQL_ATT_SCVoice_Rep](SP_usp_67_SQL_ATT_SCVoice_Rep)
 - [usp_RPT_Model_Performance_Sloping_RptMonth](SP_usp_RPT_Model_Performance_Sloping_RptMonth)
+
+
+---
+
+## Power BI Reports
+
+### Git Integration Test
+
+- [Amex Neustar](Git%20Integration%20Test__Amex%20Neustar)
+- [Email](Git%20Integration%20Test__Email)
+
+### Git-Integration-Test
+
+- [Active-Inventory-Performance](Git-Integration-Test__Active-Inventory-Performance)
 
 
 ---
