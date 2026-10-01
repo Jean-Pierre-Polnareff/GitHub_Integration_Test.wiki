@@ -285,36 +285,6 @@ _Solid line = active relationship, dashed = inactive. → single-direction filte
 
 ## Users
 
-| # | UserId |
-|---|--------|
-| 1 | Amod.Ramugade@radiusgs.com |
-| 2 | Meraj.Sayyed@radiusgs.com |
-| 3 | donald.schnabel@radiusgs.com |
-| 4 | Sankeerth.Mamidi@radiusgs.com |
-| 5 | Jessica.Rushing@radiusgs.com |
-| 6 | Serena.Griffiths@radiusgs.com |
-| 7 | Shouvik.Maitra@radiusgs.com |
-| 8 | Rahil.Ansari@radiusgs.com |
-| 9 | yer.vang@radiusgs.com |
-| 10 | Heather.Hageman@radiusgs.com |
-| 11 | Paul.Macolino@radiusgs.com |
-| 12 | bilal.shaikh@radiusgs.com |
-| 13 | Scott.Bogar@radiusgs.com |
-| 14 | bob.ruff@radiusgs.com |
-| 15 | linda.geisler@radiusgs.com |
-| 16 | chad.schaefer@radiusgs.com |
-| 17 | Stanley.Martin@radiusgs.com |
-| 18 | doug.whitcomb@radiusgs.com |
-| 19 | Joshua.Gossman@radiusgs.com |
-| 20 | Marshall.Rodrigues@radiusgs.com |
-| 21 | Nadim.Shaikh@radiusgs.com |
-| 22 | pete.afflerbach@radiusgs.com |
-| 23 | Andrea.Marks@radiusgs.com |
-| 24 | Shannon.Watson@radiusgs.com |
-| 25 | jeremiah.reichert@radiusgs.com |
-| 26 | Jessica.Staggs@radiusgs.com |
-| 27 | steve.leckerman@radiusgs.com |
-
 ---
 
 ## Point of Contact
