@@ -213,6 +213,7 @@
 ### Git-Integration-Test
 
 - [Active-Inventory-Performance](Git-Integration-Test__Active-Inventory-Performance)
+- [Email](Git-Integration-Test__Email)
 
 
 ---
