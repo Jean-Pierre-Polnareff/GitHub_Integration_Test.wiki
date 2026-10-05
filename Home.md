@@ -19,6 +19,23 @@
 
 ---
 
+## Power BI Reports
+
+Link to Power-BI Docs: [Documents](https://radiusgs.sharepoint.com/sites/analytics/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fanalytics%2FShared%20Documents%2FTraining%2FPBI%20Documentation&ovuser=dac3b0e3%2D723d%2D4e6e%2D97fd%2Db759014eb12f%2CAakash%2EB%40radiusgs%2Ecom&TeamsCID=cc22b258%2D2edc%2D4caa%2D8bfd%2Dbbbcd13fceec&OR=Teams%2DHL&CT=1790869209515&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA5MDMxNTgyMCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D)
+
+### Git Integration Test
+
+- [Amex Neustar](Git%20Integration%20Test__Amex%20Neustar)
+- [Email](Git%20Integration%20Test__Email)
+
+### Git-Integration-Test
+
+- [Active-Inventory-Performance](Git-Integration-Test__Active-Inventory-Performance)
+- [Email](Git-Integration-Test__Email)
+
+
+---
+
 ## SQL Stored Procedures
 
 ### BISQL
@@ -27,19 +44,31 @@
 
 ##### dbo
 
+- [RPT_Todds_RPT_PlacementHistory](SP_RPT_Todds_RPT_PlacementHistory)
 - [Sp_UpdateStatsAndLoadDetails_CLIENT_ANALYTICS](SP_Sp_UpdateStatsAndLoadDetails_CLIENT_ANALYTICS)
 - [XGBRegressionModel](SP_XGBRegressionModel)
 - [rpt_RPT_Monthly_ActiveInventory](SP_rpt_RPT_Monthly_ActiveInventory)
 - [rpt_pull_client_envision_disputes_monthly_ClientID](SP_rpt_pull_client_envision_disputes_monthly_ClientID)
+- [rpt_transfer_mnsql5](SP_rpt_transfer_mnsql5)
+- [rpt_transfer_mnsql5_daily](SP_rpt_transfer_mnsql5_daily)
+- [sp_Amex_Call_Exceptions_30_and_60_days](SP_sp_Amex_Call_Exceptions_30_and_60_days)
 - [sp_Amex_Call_Exceptions_30_and_60_days_bkp](SP_sp_Amex_Call_Exceptions_30_and_60_days_bkp)
 - [sp_INS_RPT_Web_Recurring_Payments](SP_sp_INS_RPT_Web_Recurring_Payments)
 - [sp_INS_RPT_Web_Waterfall_Metrics_Data_Client_Summary](SP_sp_INS_RPT_Web_Waterfall_Metrics_Data_Client_Summary)
 - [sp_INS_RPT_Web_Waterfall_Metrics_Data_Client_Summary_1](SP_sp_INS_RPT_Web_Waterfall_Metrics_Data_Client_Summary_1)
 - [sp_INS_RPT_Web_Waterfall_Metrics_Data_Client_Summary_2](SP_sp_INS_RPT_Web_Waterfall_Metrics_Data_Client_Summary_2)
+- [sp_INS_RPT_Web_Waterfall_New_Monthly_Table](SP_sp_INS_RPT_Web_Waterfall_New_Monthly_Table)
 - [sp_INS_RPT_Web_Waterfall_New_Monthly_Table_Pivot](SP_sp_INS_RPT_Web_Waterfall_New_Monthly_Table_Pivot)
+- [sp_INS_RPT_client_Southwood_Bi-Monthly_Activity](SP_sp_INS_RPT_client_Southwood_Bi-Monthly_Activity)
+- [sp_INS_RPT_payment_detail_new](SP_sp_INS_RPT_payment_detail_new)
+- [sp_INS_client_PRA_Group_Daily_Email_SMS](SP_sp_INS_client_PRA_Group_Daily_Email_SMS)
 - [sp_INS_client_Southwood_Daily_Active_Inv_Performance](SP_sp_INS_client_Southwood_Daily_Active_Inv_Performance)
 - [sp_INS_client_Southwood_Daily_Active_Inv_Performance_1](SP_sp_INS_client_Southwood_Daily_Active_Inv_Performance_1)
+- [sp_INS_client_Southwood_Daily_Active_Inv_Performance_RadiusCall](SP_sp_INS_client_Southwood_Daily_Active_Inv_Performance_RadiusCall)
+- [sp_INS_client_Southwood_Daily_Active_Inv_Performance_RadiusCall_1](SP_sp_INS_client_Southwood_Daily_Active_Inv_Performance_RadiusCall_1)
 - [sp_INS_client_Southwood_Daily_Active_Inv_Performance_RadiusCall_2](SP_sp_INS_client_Southwood_Daily_Active_Inv_Performance_RadiusCall_2)
+- [sp_INS_client_Southwood_Report_Call_Activity](SP_sp_INS_client_Southwood_Report_Call_Activity)
+- [sp_INS_client_Southwood_Report_Call_Activity_2](SP_sp_INS_client_Southwood_Report_Call_Activity_2)
 - [sp_RPT_Batch_Inv_Performance](SP_sp_RPT_Batch_Inv_Performance)
 - [sp_RPT_Batch_Inv_Performance_1](SP_sp_RPT_Batch_Inv_Performance_1)
 - [sp_RPT_Batch_Inv_Performance_2](SP_sp_RPT_Batch_Inv_Performance_2)
@@ -55,13 +84,18 @@
 - [sp_SMPROD_Daily_Email_Activity](SP_sp_SMPROD_Daily_Email_Activity)
 - [sp_SendHotlistMail](SP_sp_SendHotlistMail)
 - [sp_amex_payment_portal_QA_export](SP_sp_amex_payment_portal_QA_export)
+- [sp_amex_payment_portal_QA_export_1](SP_sp_amex_payment_portal_QA_export_1)
 - [sp_ins_Client_USBank_Vendor_Pay](SP_sp_ins_Client_USBank_Vendor_Pay)
 - [sp_ins_FACS_firstrpc](SP_sp_ins_FACS_firstrpc)
 - [sp_ins_FACS_firstrpc_day](SP_sp_ins_FACS_firstrpc_day)
+- [sp_ins_RPT_DialerExceptionClientSpecific](SP_sp_ins_RPT_DialerExceptionClientSpecific)
+- [sp_ins_RPT_FACS_Client_Placement_History](SP_sp_ins_RPT_FACS_Client_Placement_History)
 - [sp_ins_RPT_Optin_Inventory_by_Month](SP_sp_ins_RPT_Optin_Inventory_by_Month)
 - [sp_ins_RPT_Optin_Inventory_by_Month_1](SP_sp_ins_RPT_Optin_Inventory_by_Month_1)
+- [sp_ins_RPT_calls_for_callminer](SP_sp_ins_RPT_calls_for_callminer)
 - [sp_ins_RPT_calls_for_callminer_1](SP_sp_ins_RPT_calls_for_callminer_1)
 - [sp_ins_Web_Waterfall_Visits_by_Source](SP_sp_ins_Web_Waterfall_Visits_by_Source)
+- [sp_ins_Web_Waterfall_Visits_by_Source_2](SP_sp_ins_Web_Waterfall_Visits_by_Source_2)
 - [sp_ins_Web_Waterfall_Visits_by_Source_CustomerID](SP_sp_ins_Web_Waterfall_Visits_by_Source_CustomerID)
 - [sp_ins_client_Citi_callsbystate](SP_sp_ins_client_Citi_callsbystate)
 - [sp_ins_client_usbank_firstrpc](SP_sp_ins_client_usbank_firstrpc)
@@ -168,6 +202,7 @@
 - [usp_RPT_email_guid_INS_delete](SP_usp_RPT_email_guid_INS_delete)
 - [usp_RPT_fact_letter_idn_excpt](SP_usp_RPT_fact_letter_idn_excpt)
 - [usp_Radius_call_Stats](SP_usp_Radius_call_Stats)
+- [usp_RptART_MTDDailyProduction](SP_usp_RptART_MTDDailyProduction)
 - [usp_client_BridgeCrest_MUM_Uverse_Primary_Inbound_SMS_CTA4_Calls_Daily](SP_usp_client_BridgeCrest_MUM_Uverse_Primary_Inbound_SMS_CTA4_Calls_Daily)
 - [usp_client_amex_segment_missing_notify](SP_usp_client_amex_segment_missing_notify)
 - [usp_client_amex_segment_missing_notify_1](SP_usp_client_amex_segment_missing_notify_1)
@@ -199,23 +234,6 @@
 - [usp_21_SQL_AXPINCENTIVE_Update_2](SP_usp_21_SQL_AXPINCENTIVE_Update_2)
 - [usp_67_SQL_ATT_SCVoice_Rep](SP_usp_67_SQL_ATT_SCVoice_Rep)
 - [usp_RPT_Model_Performance_Sloping_RptMonth](SP_usp_RPT_Model_Performance_Sloping_RptMonth)
-
-
----
-
-## Power BI Reports
-
-Link to Power-BI Docs: [Documents](https://radiusgs.sharepoint.com/sites/analytics/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fanalytics%2FShared%20Documents%2FTraining%2FPBI%20Documentation&ovuser=dac3b0e3%2D723d%2D4e6e%2D97fd%2Db759014eb12f%2CAakash%2EB%40radiusgs%2Ecom&TeamsCID=cc22b258%2D2edc%2D4caa%2D8bfd%2Dbbbcd13fceec&OR=Teams%2DHL&CT=1790869209515&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA5MDMxNTgyMCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D)
-
-### Git Integration Test
-
-- [Amex Neustar](Git%20Integration%20Test__Amex%20Neustar)
-- [Email](Git%20Integration%20Test__Email)
-
-### Git-Integration-Test
-
-- [Active-Inventory-Performance](Git-Integration-Test__Active-Inventory-Performance)
-- [Email](Git-Integration-Test__Email)
 
 
 ---
