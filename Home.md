@@ -19,23 +19,6 @@
 
 ---
 
-## Power BI Reports
-
-Link to Power-BI Docs: [Documents](https://radiusgs.sharepoint.com/sites/analytics/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fanalytics%2FShared%20Documents%2FTraining%2FPBI%20Documentation&ovuser=dac3b0e3%2D723d%2D4e6e%2D97fd%2Db759014eb12f%2CAakash%2EB%40radiusgs%2Ecom&TeamsCID=cc22b258%2D2edc%2D4caa%2D8bfd%2Dbbbcd13fceec&OR=Teams%2DHL&CT=1790869209515&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA5MDMxNTgyMCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D)
-
-### Git Integration Test
-
-- [Amex Neustar](Git%20Integration%20Test__Amex%20Neustar)
-- [Email](Git%20Integration%20Test__Email)
-
-### Git-Integration-Test
-
-- [Active-Inventory-Performance](Git-Integration-Test__Active-Inventory-Performance)
-- [Email](Git-Integration-Test__Email)
-
-
----
-
 ## SQL Stored Procedures
 
 ### BISQL
