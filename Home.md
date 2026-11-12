@@ -223,13 +223,12 @@
 
 ## Power BI Reports
 
-Link To PowerBI Doc: [PowerBI Doc](https://radiusgs.sharepoint.com/sites/analytics/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fanalytics%2FShared%20Documents%2FTraining%2FPBI%20Documentation&ovuser=dac3b0e3%2D723d%2D4e6e%2D97fd%2Db759014eb12f%2CAakash%2EB%40radiusgs%2Ecom&TeamsCID=09a5d6c1%2D4e95%2D43a0%2D8b2e%2D17918353cb93&OR=Teams%2DHL&CT=1791899628465&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA5MTcxMjIyMiIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D)
-
 ### Git Integration Test
 
 - [Active Inventory Performance](Git%20Integration%20Test__Active%20Inventory%20Performance)
 - [Amex Neustar](Git%20Integration%20Test__Amex%20Neustar)
 - [Email](Git%20Integration%20Test__Email)
+- [Web Waterfall](Git%20Integration%20Test__Web%20Waterfall)
 
 
 ---
