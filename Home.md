@@ -226,6 +226,7 @@
 ### Git Integration Test
 
 - [Active Inventory Performance](Git%20Integration%20Test__Active%20Inventory%20Performance)
+- [Amex Digital Report](Git%20Integration%20Test__Amex%20Digital%20Report)
 - [Amex Neustar](Git%20Integration%20Test__Amex%20Neustar)
 - [Email](Git%20Integration%20Test__Email)
 - [Web Waterfall](Git%20Integration%20Test__Web%20Waterfall)
