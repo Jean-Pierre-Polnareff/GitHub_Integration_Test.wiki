@@ -421,6 +421,7 @@ _Solid line = active relationship, dashed = inactive. → single-direction filte
 | Web_Waterfall_Visits_by_Source | Email | VAR Email_Pay = CALCULATE( SUM(Web_Waterfall_Visits_by_Source[Payments]), Web_Waterfall_Visits_by_Source[Campaign] = "Email" ) RETURN DIVIDE(Email_Pay,1000) |
 | Web_Waterfall_Visits_by_Source | Portal | VAR Generic_Pay = CALCULATE(  SUM(Web_Waterfall_Visits_by_Source[Payments]), Web_Waterfall_Visits_by_Source[Campaign] = "Generic"  ) RETURN DIVIDE (Generic_Pay,1000) |
 | Web_Waterfall_Visits_by_Source | Total | CALCULATE(DIVIDE(SUM(RPT_payment_detail[total_collections]),1000)) |
+| Web_Waterfall_Visits_by_Source | SMS | VAR SMS_Pay = CALCULATE( SUM(Web_Waterfall_Visits_by_Source[Payments]), Web_Waterfall_Visits_by_Source[Campaign] = "SMS" ) RETURN DIVIDE(SMS_Pay,1000) |
 
 ---
 
